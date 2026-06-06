@@ -1,2 +1,3 @@
 # Repository2_0564_Data_Story_Telling_App
 Repository2_0564_Data_Story_Telling_App
+https://raw.githubusercontent.com/24jr1a0564-ctrl/Repository2_0564_Data_Story_Telling_App/main/covid_storytelling_dataset.csv
